@@ -11,6 +11,14 @@ Pure and crisp VGA output, use your modern USB 2.0 keyboard / mouse / game contr
 
 Visit our Facebook group page ESP32-CoCo: [https://www.facebook.com/groups/1143769321691824]
 
+## Version 1.1 is out
+
+- Files, guides (English and French) and source: [ESP32-CoCo3-PRO_v1.1](ESP32-CoCo3-PRO_v1.1/README.md)
+- What is new and known issues: [release notes](ESP32-CoCo3-PRO_v1.1/RELEASE_NOTES_v1.1.md)
+- Firmware: [Releases](https://github.com/Frozenbeefpie/ESP32-CoCo3-PRO/releases)
+
+**The firmware no longer contains the CoCo ROMs.** Put your own `coco3.rom` and `disk11.rom` in the `/ROMS` folder of the SD card before you update.
+
 **************************************************
 
 ⚠️ DISCLAIMER & RISK WARNING — ESP32 FIRMWARE FLASHING ⚠️
