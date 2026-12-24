@@ -82,8 +82,10 @@ ESP32-CoCo3-PRO is released under the [MIT license](LICENSE).
 - ESP32-CoCo3 Emulator: Luc Dion, inspired by the ESP32-CoCo2 emulator by Cedric Beaudoin.
 - MC6809 core: elmerucr (MIT license); HD6309 extension written for this core from the MAME hd6309
   behaviour (BSD-3-Clause).
-- Parts ported from **MAME** (BSD-3-Clause): SN76489 (sn76496.cpp), 6551 ACIA (mos6551.cpp,
-  coco_rs232.cpp), Hi-Res joystick timing.
+- Parts ported from **MAME** (BSD-3-Clause): GIME memory mapping and row layout (gime.cpp), SN76489
+  (sn76496.cpp), AY-3-8910 (ay8910.cpp), 6551 ACIA (mos6551.cpp, coco_rs232.cpp), virtual hard disk
+  (coco_vhd.cpp), Hi-Res joystick timing. Authors and full license text:
+  [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md).
 - **EspUsbHost** 2.7.0, Tanaka Masayuki (MIT license), modified.
 - Tandy, Color Computer and CoCo are trademarks of their respective owners. This project is not
   affiliated with them.
